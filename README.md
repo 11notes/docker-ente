@@ -7,7 +7,7 @@ run Ente rootless and distroless
 
 # INTRODUCTION 📢
 
-[Ente](https://github.com/ente-io/ente) (created by [ente-io](https://github.com/ente-io)) is a service that provides a fully open source, end-to-end encrypted platform for you to store your data in the cloud without needing to trust the service provider. On top of this platform, we have built three apps so far: Ente Photos (an alternative to Apple and Google Photos), Ente Locker (a safe space for your most important documents and credentials), and Ente Auth (a 2FA alternative to the deprecated Authy).
+[Ente](https://github.com/ente/ente) (created by [ente](https://github.com/ente)) is a service that provides a fully open source, end-to-end encrypted platform for you to store your data in the cloud without needing to trust the service provider. On top of this platform, we have built three apps so far: Ente Photos (an alternative to Apple and Google Photos), Ente Locker (a safe space for your most important documents and credentials), and Ente Auth (a 2FA alternative to the deprecated Authy).
 
 ![ENTEAUTH](https://github.com/11notes/docker-ente/blob/master/img/EnteAuth.png?raw=true)
 
@@ -37,6 +37,7 @@ Below you find a comparison between this image and the most used or original one
 | **image** | **size on disk** | **init default as** | **[distroless](https://github.com/11notes/RTFM/blob/main/linux/container/image/distroless.md)** | supported architectures | total fixable CVEs<sup>*</sup> (critical/high/medium)
 | ---: | ---: | :---: | :---: | :---: | :--- |
 | 11notes/ente | 44MB | 1000:1000 | ✅ | amd64, arm64 | 0/0/0 |
+| ente/server | 66MB | 0:0 | ❌ | amd64, arm64 | 1/14/4 |
 
 <sup>*</sup> *The numbers show the total amount of CVEs present in the image that would have a fix available but the fix was not applied. Not every CVE is dangerous for the end user of this image.*
 
@@ -294,7 +295,7 @@ docker pull quay.io/11notes/ente:2026.12.22
 >* [11notes/distroless:localhealth](https://github.com/11notes/docker-distroless/blob/master/localhealth.dockerfile) - app to execute HTTP requests only on 127.0.0.1
 
 # BUILT WITH 🧰
-* [ente](https://github.com/ente-io/ente)
+* [ente](https://github.com/ente/ente)
 
 # GENERAL TIPS 📌
 > [!TIP]
@@ -304,4 +305,4 @@ docker pull quay.io/11notes/ente:2026.12.22
 # ElevenNotes™️
 This image is provided to you at your own risk. Always make backups before updating an image to a different version. Check the [releases](https://github.com/11notes/docker-ente/releases) for breaking changes. If you have any problems with using this image simply raise an [issue](https://github.com/11notes/docker-ente/issues), thanks. If you have a question or inputs please create a new [discussion](https://github.com/11notes/docker-ente/discussions) instead of an issue. You can find all my other repositories on [github](https://github.com/11notes?tab=repositories).
 
-*created 27.12.2026, 16:13:38 (CET)*
+*created 27.12.2026, 16:21:43 (CET)*
