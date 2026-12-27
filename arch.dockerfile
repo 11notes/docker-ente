@@ -32,7 +32,10 @@
     go mod tidy;
 
   # fix no logs on health check
-  COPY ./build/go/ente /go/ente
+  RUN set -ex; \
+    cd ${BUILD_ROOT}; \
+    sed -i '/^func Logger(/,/return func(c \*gin.Context) {/ s|return func(c \*gin.Context) {|&\n\t\tif c.Request.URL.Path == "/ping" {\n\t\t\tc.Next()\n\t\t\treturn\n\t\t}|' ./pkg/middleware/request_logger.go; \
+    grep -q 'c.Request.URL.Path == "/ping"' ./pkg/middleware/request_logger.go;
 
   RUN set -ex; \
     # fix configuration path
