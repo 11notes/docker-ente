@@ -4,7 +4,7 @@
 # GLOBAL
   ARG APP_UID=1000 \
       APP_GID=1000 \
-      APP_GO_VERSION=0.0
+      APP_GO_VERSION=0
 
 # :: FOREIGN IMAGES
   FROM 11notes/distroless AS distroless
