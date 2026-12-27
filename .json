@@ -1,15 +1,11 @@
 {
   "image": "11notes/ente",
-  "platform":"amd64,arm64",
+  "platform": "amd64,arm64",
   "name": "ente",
   "root": "/ente",
-  "build": {
-    "args": {
-      "version_build": "a38c4e3"
-    }
-  },
+  "build": "aaee087cdb436862455fae9fdc03bcb3a8df44c3",
   "semver": {
-    "version": "2026.11.2"
+    "version": "2026.12.22"
   },
   "readme": {
     "description": "run Ente rootless and distroless",
