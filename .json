@@ -3,9 +3,9 @@
   "platform": "amd64,arm64",
   "name": "ente",
   "root": "/ente",
-  "build": "aaee087cdb436862455fae9fdc03bcb3a8df44c3",
+  "build": "5261f96da23dea120fc97e0a652d41843858160c",
   "semver": {
-    "version": "2026.12.22"
+    "version": "2026.12.28"
   },
   "readme": {
     "description": "run Ente rootless and distroless",
