@@ -18,7 +18,7 @@ services:
         restart: true
       mc:
         condition: service_completed_successfully
-    image: "11notes/ente:2026.12.28"
+    image: "11notes/ente:2026.12.29"
     <<: *lockdown
     environment:
       TZ: "Europe/Zurich"
